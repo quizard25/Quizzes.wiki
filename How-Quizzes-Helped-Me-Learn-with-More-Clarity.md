@@ -9,8 +9,11 @@ The biggest change for me was when I began making my own quizzes rather than jus
 Creating quizzes changed my revision style. Instead of revising everything equally, I concentrated on topics that repeatedly caused problems. This made revision calmer and more effective. Over time, I noticed clear benefits:
 
 ✔ Weak areas became obvious
+
 ✔ Revision felt focused rather than random
+
 ✔ Less time was spent rereading
+
 ✔ Confidence grew because progress was visible
 
 ## Why Quizard Works Well as a Best Quiz Maker for Teachers
